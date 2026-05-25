@@ -33,16 +33,12 @@ To explore or test any of the lab submissions locally:
    ```bash
    git clone https://github.com/semiculine/SCU_CSEN.git
 
-```
-
 2. **Navigate to the specific course and lab directory:**
-```bash
-cd SCU_CSEN/CSEN12/Lab3
-
-```
+   ```bash
+   cd SCU_CSEN/CSEN12/Lab3
 
 
 3. **Compile and run (example for C files):**
-```bash
-gcc main.c -o program
-./program
+   ```bash
+   gcc main.c -o program
+   ./program
