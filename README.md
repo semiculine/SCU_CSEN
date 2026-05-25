@@ -37,8 +37,15 @@ To explore or test any of the lab submissions locally:
    ```bash
    cd SCU_CSEN/CSEN12/Lab3
 
+3. **Extract the lab files:**
+   If the lab contents are packed inside a .tar archive, untar them using:
+   ```bash
+   tar -xvf lab_files.tar
+   ```
+   (Replace lab_files.tar with the actual name of the tar file in that folder).
+   
 
-3. **Compile and run (example for C files):**
+5. **Compile and run (example for C files):**
    ```bash
    gcc main.c -o program
    ./program
