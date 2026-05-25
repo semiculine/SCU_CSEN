@@ -31,7 +31,7 @@ To explore or test any of the lab submissions locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/semiculine/SCU_CSEN.git](https://github.com/semiculine/SCU_CSEN.git)
+   git clone https://github.com/semiculine/SCU_CSEN.git
 
 ```
 
