@@ -11,6 +11,7 @@ This repository is organized by term and course code. Each directory contains in
 * **`CSEN 10` / Introduction to Computer Science & Engineering:** Fundamental concepts, introductory problem-solving, and foundational programming logic.
 * **`CSEN 11` / Advanced Introduction to Computer Science & Engineering:** Deeper dive into algorithmic thinking, structured programming, and software design principles.
 * **`CSEN 12` / Abstract Data Types and Data Structures:** Implementation and analysis of essential data structures (lists, stacks, queues, trees, and graphs) and recursion.
+* **`CSEN 79` / Object-Oriented Programming and Advanced Data Structures:** Advanced development focusing on object-oriented design patterns, memory management, and robust data structures.
 * **`Future Courses`:** Space reserved for upcoming upper-division coursework, systems programming, and algorithms.
 
 ---
