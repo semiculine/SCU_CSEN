@@ -38,7 +38,7 @@ To explore or test any of the lab submissions locally:
    cd SCU_CSEN/CSEN12/Lab3
 
 3. **Extract the lab files:**
-   *If the lab contents are packed inside a `.tar` archive, untar them using:
+   * If the lab contents are packed inside a `.tar` archive, untar them using:
    ```bash
    tar -xvf lab_files.tar
    ```
