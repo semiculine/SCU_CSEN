@@ -33,20 +33,23 @@ To explore or test any of the lab submissions locally:
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/semiculine/SCU_CSEN.git
+   ```
 
 2. **Navigate to the specific course and lab directory:**
    ```bash
    cd SCU_CSEN/CSEN12/Lab3
+   ```
 
 3. **Extract the lab files:**
    * If the lab contents are packed inside a `.tar` archive, untar them using:
    ```bash
    tar -xvf lab_files.tar
    ```
-   *(Replace lab_files.tar with the actual name of the tar file in that folder).*
+   *(Replace lab_files with the actual name of the tar file in that folder).*
    
 
 5. **Compile and run (example for C files):**
    ```bash
    gcc main.c -o program
    ./program
+   ```
